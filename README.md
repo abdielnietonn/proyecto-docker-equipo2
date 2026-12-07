@@ -39,3 +39,4 @@ No usar `docker compose down -v`: elimina el volumen y se pierden los datos.
 - `Dockerfile`: imagen de la aplicación web
 - `compose.yaml`: servicios `web` y `db`, red interna y volumen nombrado `datos_db`
 - `.env.example`: plantilla de variables (valores ficticios)
+- `db/`: script `init.sql` que crea la tabla.
